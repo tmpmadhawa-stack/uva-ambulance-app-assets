@@ -1,0 +1,28 @@
+
+{
+  "id": "./",
+  "name": "ඌව පළාත් හදිසි ආපදා ගිලන්රථ සේවාව",
+  "short_name": "ගිලන්රථ සේවාව",
+  "description": "ආසන්නතම රෝහල් සහ ගිලන්රථ රියදුරන් සොයන සේවාව",
+  "lang": "si",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f5f9",
+  "theme_color": "#0b2d5c",
+  "icons": [
+    {
+      "src": "ambulance-service-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "ambulance-service-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
