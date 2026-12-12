@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>ඌව පළාත් හදිසි ආපදා ගිලන්රථ සේවාව</title>
+
+  <meta name="description" content="ආසන්නතම රෝහල් සහ ගිලන්රථ රියදුරන් සොයන සේවාව">
+  <meta name="theme-color" content="#0b2d5c">
+
+  <link rel="manifest" href="manifest.json">
+
+  <link rel="icon" type="image/png"
+        sizes="192x192"
+        href="ambulance-service-icon-192.png">
+
+  <link rel="apple-touch-icon"
+        href="ambulance-service-apple-touch-icon-180.png">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #f2f5f9;
+      font-family: Arial, sans-serif;
+    }
+
+    #app {
+      width: 100%;
+      height: 100%;
+      height: 100dvh;
+    }
+
+    iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: none;
+      background: #f2f5f9;
+    }
+  </style>
+</head>
+
+<body>
+
+  <main id="app">
+    <iframe
+      src="https://script.google.com/macros/s/AKfycbwju8sRI2HnFny9bFKWkofUdIEc4QU_SYUWcduF9W8y_VM5u68tC2auqQyP5w7lXWUDsg/exec"
+      title="ඌව පළාත් හදිසි ආපදා ගිලන්රථ සේවාව"
+      allow="geolocation"
+      allowfullscreen>
+    </iframe>
+  </main>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function() {
+        navigator.serviceWorker.register('./service-worker.js')
+          .catch(function(error) {
+            console.error('Service Worker Error:', error);
+          });
+      });
+    }
+  </script>
+
+</body>
+</html>
